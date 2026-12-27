@@ -6,13 +6,13 @@ with open('requirements.txt') as f:
 setup(
     name='telenotify',
     version='0.0.3',
-    description='bot that send telegram notify message',
+    description='Preview job outcomes and send Telegram notifications',
     url='https://github.com/voidful/telenotify',
     author='Voidful',
     author_email='voidful.stack@gmail.com',
     long_description=open("README.md", encoding="utf8").read(),
     long_description_content_type="text/markdown",
-    setup_requires=['setuptools-git'],
+    python_requires='>=3.10',
     classifiers=[
         'Development Status :: 4 - Beta',
         "License :: OSI Approved :: Apache Software License",
