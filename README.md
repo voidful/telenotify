@@ -3,6 +3,8 @@
 Preview Python job outcomes locally, notify one Telegram chat when a job
 finishes, or publish periodic updates to subscribers.
 
+[Examples](example) · [Python package](setup.py) · [Dependencies](requirements.txt) · [Tests](tests)
+
 ## Preview without a bot
 
 From this checkout with Python 3.10+, run the following command. This path
